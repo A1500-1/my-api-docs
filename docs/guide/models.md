@@ -4,7 +4,7 @@ outline: deep
 
 # 模型列表
 
-更新于 **2026-12-02**，以 API 实际模型列表为准。
+更新于 **2026-12-11**，以 API 实际模型列表为准。
 
 支持酒馆、ChatBox、Cherry Studio、RikkaHub 等客户端。
 
@@ -107,13 +107,15 @@ outline: deep
 
 ### Antigravity（反重力）渠道
 
-按调用次数计费，单次价格见下表。
-
-| 模型版本 | 模型 ID | 计费 |
+| 模型版本 | 模型 ID | 基础单次价格 |
 | --- | --- | --- |
 | Gemini 4 Carbon<Badge type="tip" text="新" /> | `Gemini-4-Carbon/Antigravity` | 7 额度 / 次（约 ¥0.42） |
 | Gemini 4 Neon<Badge type="tip" text="新" /> | `Gemini-4-Neon/Antigravity` | 5 额度 / 次（约 ¥0.30） |
 | Gemini 4 Hydrogen<Badge type="tip" text="新" /> | `Gemini-4-Hydrogen/Antigravity` | 2.5 额度 / 次（约 ¥0.15） |
+
+> 北京时间 **2026 年 12 月 9 日 00:00** 起，Gemini 4 Neon 和 4 Carbon 按上下文长度扣费。**15 万 Token 及以内**按基础单次价格扣费。超过 15 万 Token 后，每 15 万 Token 算一段，不足一段按一段计。超过 15 万至 30 万（含）按基础价的 2 倍扣费，超过 30 万至 45 万（含）按 3 倍扣费，依此类推，最高按 8 倍扣费。
+>
+> 例如，20 万 Token 的一次调用，Neon 扣 10 额度，Carbon 扣 14 额度。
 
 ### Playground 渠道（测试）
 
