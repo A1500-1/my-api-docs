@@ -113,9 +113,10 @@ outline: deep
 | Gemini 4 Neon<Badge type="tip" text="新" /> | `Gemini-4-Neon/Antigravity` | 5 额度 / 次（约 ¥0.30） |
 | Gemini 4 Hydrogen<Badge type="tip" text="新" /> | `Gemini-4-Hydrogen/Antigravity` | 2.5 额度 / 次（约 ¥0.15） |
 
-> 北京时间 **2026 年 12 月 9 日 00:00** 起，Gemini 4 Neon 和 4 Carbon 按上下文长度扣费。**15 万 Token 及以内**按基础单次价格扣费。超过 15 万 Token 后，每 15 万 Token 算一段，不足一段按一段计。超过 15 万至 30 万（含）按基础价的 2 倍扣费，超过 30 万至 45 万（含）按 3 倍扣费，依此类推，最高按 8 倍扣费。
+> **4 Neon 和 4 Carbon** 从北京时间 2026 年 12 月 9 日 00:00 起按上下文长度扣费。
 >
-> 例如，20 万 Token 的一次调用，Neon 扣 10 额度，Carbon 扣 14 额度。
+> - **15 万 Token 及以内**按表中价格扣 1 次。
+> - **超过 15 万 Token**时，按总长度每 15 万计 1 次，向上取整，最多扣 8 次。比如 20 万扣 2 次，35 万扣 3 次。
 
 ### Playground 渠道（测试）
 
