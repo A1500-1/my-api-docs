@@ -17,7 +17,7 @@
 | 60 元 | 1000 |
 | 600 元 | 10000 |
 
-没有时间限制，用不完也不会作废。Claude、Gemini、DeepSeek、GLM、Kimi、MiniMax、Grok 都能用，共用这一份额度，按 token 扣。单价看 [模型列表](/guide/models)。
+没有时间限制，用不完也不会作废。Claude、Gemini、DeepSeek、GLM、Kimi、MiniMax 都能用，共用这一份额度，按 token 扣。单价看 [模型列表](/guide/models)。
 
 拿不准先来 6 块的。
 

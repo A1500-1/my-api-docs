@@ -4,7 +4,7 @@ outline: deep
 
 # 模型列表
 
-更新于 **2026-12-11**，以 API 实际模型列表为准。
+更新于 **2026-12-18**，以 API 实际模型列表为准。
 
 支持酒馆、ChatBox、Cherry Studio、RikkaHub 等客户端。
 
@@ -12,7 +12,6 @@ outline: deep
   <a href="#claude">Claude</a>
   <a href="#gemini">Gemini</a>
   <a href="#国产模型">国产模型</a>
-  <a href="#grok">Grok</a>
 </nav>
 
 ## 价格说明
@@ -90,17 +89,6 @@ outline: deep
 
 > **缓存**：读取为输入价的 10%（Claude 5.5 系列为 5%）；5 分钟写入为 125%，Claude 5.5 系列另支持 1 小时写入，为 200%。
 
-### Antigravity 渠道
-
-按 Token 用量计费，渠道倍率 **0.4x**，价格见下表。
-
-| 模型版本 | 模型 ID | 优惠价<br><small>元/百万token<br>输入 / 输出</small> | 官方价<br><small>美元/百万token<br>输入 / 输出</small> |
-| --- | --- | --- | --- |
-| Claude 5.5 Opus | `Claude-5-5-Opus/Antigravity [按量][0.4x]` | ¥1.6 / ¥8 | $4 / $20 |
-| Claude 5.5 Sonnet | `Claude-5-5-Sonnet/Antigravity [按量][0.4x]` | ¥0.8 / ¥4 | $2 / $10 |
-
-> **缓存**：读取为输入价的 10%（Claude 5.5 系列为 5%）；5 分钟写入为 125%，Claude 5.5 系列另支持 1 小时写入，为 200%。
-
 ## Gemini
 
 按次计费可选 **Antigravity（反重力）** 或 **Playground（测试）**；按 Token 用量计费可选 **官方 API**。
@@ -125,7 +113,6 @@ outline: deep
 | 模型版本 | 模型 ID | 计费 |
 | --- | --- | --- |
 | Gemini 4 Carbon<Badge type="tip" text="新" /> | `Gemini-4-Carbon/Playground` | 7 额度 / 次（约 ¥0.42） |
-| Gemini 4 Argon | `Gemini-4-Argon/Playground` | 7 额度 / 次（约 ¥0.42） |
 | Gemini 4 Neon<Badge type="tip" text="新" /> | `Gemini-4-Neon/Playground` | 5 额度 / 次（约 ¥0.30） |
 | Gemini 4 Hydrogen<Badge type="tip" text="新" /> | `Gemini-4-Hydrogen/Playground` | 1.2 额度 / 次（约 ¥0.072） |
 | Gemini 3.8 Flash | `Gemini-3.8-Flash/Playground` | 0.6 额度 / 次（约 ¥0.036） |
@@ -209,19 +196,6 @@ K3.1 两款价格依据渠道计费配置，括号内价格按 8 折规则换算
 
 官方价：[MiniMax 计费文档](https://platform.minimax.cn/docs/pricing/overview)。
 
-## Grok
-
-按 Token 用量计费，渠道倍率 **0.4x**，价格见下表。
-
-| 模型版本 | 模型 ID | 优惠价<br><small>元/百万token<br>输入 / 输出</small> | 官方价<br><small>美元/百万token<br>输入 / 输出</small> |
-| --- | --- | --- | --- |
-| Grok 4.7 Heavy | `Grok-4.7/Heavy [按量][0.4x]` | ¥0.8 / ¥2.4<br><small>提示 ≥200K：¥1.6 / ¥4.8</small> | $2 / $6<br><small>提示 ≥200K：$4 / $12</small> |
-| Grok 4.6 Heavy | `Grok-4.6/Heavy [按量][0.4x]` | ¥0.8 / ¥2.4<br><small>提示 ≥200K：¥1.6 / ¥4.8</small> | $2 / $6<br><small>提示 ≥200K：$4 / $12</small> |
-
-> **缓存**：读取为输入价的 25%；5 分钟写入按输入价计费。
->
-> **长上下文**：提示达到 200K Token 时，整次请求按高价档计费。
-
 ## 使用说明
 
 复制表格中的完整模型 ID；其中的渠道后缀、方括号标记均属于 ID。客户端列表为空时，可手动填写。`-thinking` 版本可独立调用，价格见对应模型行。
@@ -231,7 +205,7 @@ K3.1 两款价格依据渠道计费配置，括号内价格按 8 折规则换算
 - **OpenAI 兼容接口**（`/v1/chat/completions`）：所有模型均可使用。
 - **Anthropic 接口**（`/v1/messages`）：Claude 系列可使用。
 - **Gemini 原生接口**（`/v1beta/models/{model}:generateContent`）：Gemini 系列可使用。
-- **Responses API**（`/v1/responses`）：Gemini、Grok、DeepSeek、GLM、Kimi、MiniMax 可使用，支持流式输出；Claude 请使用前两种接口。
+- **Responses API**（`/v1/responses`）：Gemini、DeepSeek、GLM、Kimi、MiniMax 可使用，支持流式输出；Claude 请使用前两种接口。
 
 接入步骤见 [API 使用教程](./)，套餐与购买规则见[购买与套餐](/buy)。
 
