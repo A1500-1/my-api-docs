@@ -4,7 +4,7 @@ outline: deep
 
 # 模型列表
 
-更新于 **2026-12-18**，以 API 实际模型列表为准。
+更新于 **2026-12-19**，以 API 实际模型列表为准。
 
 支持酒馆、ChatBox、Cherry Studio、RikkaHub 等客户端。
 
@@ -71,7 +71,7 @@ outline: deep
 | Claude 4.6 Opus | `Claude-4-6-Opus/Anthropic [7r:1$][按量][官方API]` | ¥35 / ¥175 | $5 / $25 |
 | Claude 4.6 Sonnet | `Claude-4-6-Sonnet/Anthropic [7r:1$][按量][官方API]` | ¥21 / ¥105 | $3 / $15 |
 
-> **缓存**：读取为输入价的 10%（Claude 5.5 系列为 5%，Claude 5.1 / 5.2 Fable 为 2.5%）；写入为输入价的 125%。
+> **缓存**：读取为输入价的 10%（Claude 5.5 系列为 5%，Claude 5.1 / 5.2 Fable 为 2.5%）；5 分钟写入为 125%，Claude 5.5 系列、5.1 / 5.2 Fable 另支持 1 小时写入，为 200%。
 
 ### Kiro 渠道
 
@@ -115,6 +115,7 @@ outline: deep
 | Gemini 4 Carbon<Badge type="tip" text="新" /> | `Gemini-4-Carbon/Playground` | 7 额度 / 次（约 ¥0.42） |
 | Gemini 4 Neon<Badge type="tip" text="新" /> | `Gemini-4-Neon/Playground` | 5 额度 / 次（约 ¥0.30） |
 | Gemini 4 Hydrogen<Badge type="tip" text="新" /> | `Gemini-4-Hydrogen/Playground` | 1.2 额度 / 次（约 ¥0.072） |
+| Gemini Helium<Badge type="tip" text="新" /> | `Gemini-Helium/Playground` | 1.2 额度 / 次（约 ¥0.072） |
 | Gemini 3.8 Flash | `Gemini-3.8-Flash/Playground` | 0.6 额度 / 次（约 ¥0.036） |
 | Gemini 3.6 Flash | `Gemini-3.6-Flash/Playground` | 0.3 额度 / 次（约 ¥0.018） |
 | Gemini 3.1 Pro | `Gemini-3.1-Pro/Playground` | 1.8 额度 / 次（约 ¥0.108） |
@@ -129,6 +130,7 @@ outline: deep
 | Gemini 4 Argon | `Gemini-4-Argon [按量][官方API]` | ¥28.04 / ¥140.20 | $4 / $20 |
 | Gemini 4 Neon<Badge type="tip" text="新" /> | `Gemini-4-Neon [按量][官方API]` | ¥21.03 / ¥105.15 | $3 / $15 |
 | Gemini 4 Hydrogen<Badge type="tip" text="新" /> | `Gemini-4-Hydrogen [按量][官方API]` | ¥10.51 / ¥52.57 | $1.5 / $7.5 |
+| Gemini Helium<Badge type="tip" text="新" /> | `Gemini-Helium [按量][官方API]` | ¥10.51 / ¥52.57 | $1.5 / $7.5 |
 | Gemini 3.8 Flash | `Gemini-3.8-Flash [按量][官方API]` | ¥5.26 / ¥26.29 | $0.75 / $3.75 |
 | Gemini 3.7 Flash | `Gemini-3.7-Flash [按量][官方API]` | ¥5.26 / ¥26.29 | $0.75 / $3.75 |
 | Gemini 3.6 Flash | `Gemini-3.6-Flash [按量][官方API]` | ¥5.26 / ¥26.29 | $0.75 / $3.75 |
@@ -138,7 +140,7 @@ outline: deep
 > Gemini 3.6、3.7 和 3.8 Flash 的本站半价优惠于北京时间 **2027 年 1 月 1 日 08:00** 结束。届时每百万 Token 输入 ¥10.51、输出 ¥52.57。
 
 > **缓存**：
-> - 读取：输入价的 10%，Carbon / Argon / Neon / Hydrogen 为 5%。
+> - 读取：输入价的 10%，Carbon / Argon / Neon / Hydrogen / Helium 为 5%。
 > - 1 小时缓存写入按每百万 Token 计费。3.7 / 3.8 Flash 为 ¥3.50，优惠结束后为 ¥7.01。3.1 Pro 为 ¥31.54。其余模型暂无单独报价。
 
 Gemini 官方价：[Google API 价格表](https://aistudio.google.com/docs/pricing)。
