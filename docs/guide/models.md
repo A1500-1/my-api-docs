@@ -4,7 +4,7 @@ outline: deep
 
 # 模型列表
 
-更新于 **2026-12-19**，以 API 实际模型列表为准。
+更新于 **2026-12-29**，以 API 实际模型列表为准。
 
 支持酒馆、ChatBox、Cherry Studio、RikkaHub 等客户端。
 
@@ -36,6 +36,8 @@ outline: deep
 
 | 模型版本 | 模型 ID | 优惠价<br><small>元/百万token<br>输入 / 输出</small> | 官方价<br><small>美元/百万token<br>输入 / 输出</small> |
 | --- | --- | --- | --- |
+| Claude 5.6 Opus<Badge type="tip" text="新" /> | `claude-opus-5-6` | ¥8 / ¥40 | $4 / $20 |
+| Claude 5.6 Sonnet<Badge type="tip" text="新" /> | `claude-sonnet-5-6` | ¥4 / ¥20 | $2 / $10 |
 | Claude 5.5 Opus | `claude-opus-5-5` | ¥8 / ¥40 | $4 / $20 |
 | Claude 5.5 Sonnet | `claude-sonnet-5-5` | ¥4 / ¥20 | $2 / $10 |
 | Claude 5.5 Haiku | `claude-haiku-5-5` | ¥0.2 / ¥1<br><small>上下文 >100K：¥1 / ¥5</small> | $0.1 / $0.5<br><small>上下文 >100K：$0.5 / $2.5</small> |
@@ -48,8 +50,8 @@ outline: deep
 | Claude 4.6 Sonnet | `claude-sonnet-4-6`<br>`claude-sonnet-4-6-thinking` | ¥6 / ¥30 | $3 / $15 |
 
 > **缓存**（以下比例均以输入价为基准）：
-> - 读取：通常为 10%；Claude 5.5 Opus / Sonnet 为 5%，Claude 5.1 / 5.2 Fable 为 2.5%。
-> - 写入：5 分钟为 125%；Claude 5.5 系列、5.1 / 5.2 Fable 另支持 1 小时，为 200%。
+> - 读取：通常为 10%；Claude 5.5 / 5.6 的 Opus / Sonnet 为 5%，Claude 5.1 / 5.2 Fable 为 2.5%。
+> - 写入：5 分钟为 125%；Claude 5.5 / 5.6 系列、5.1 / 5.2 Fable 另支持 1 小时，为 200%。
 >
 > 缓存按重复的提示词前缀匹配。
 
@@ -59,8 +61,11 @@ outline: deep
 
 | 模型版本 | 模型 ID | 优惠价<br><small>元/百万token<br>输入 / 输出</small> | 官方价<br><small>美元/百万token<br>输入 / 输出</small> |
 | --- | --- | --- | --- |
+| Claude 5.6 Opus<Badge type="tip" text="新" /> | `Claude-5-6-Opus/Anthropic [7r:1$][按量][官方API]` | ¥28 / ¥140 | $4 / $20 |
+| Claude 5.6 Sonnet<Badge type="tip" text="新" /> | `Claude-5-6-Sonnet/Anthropic [7r:1$][按量][官方API]` | ¥14 / ¥70 | $2 / $10 |
 | Claude 5.5 Opus | `Claude-5-5-Opus/Anthropic [7r:1$][按量][官方API]` | ¥28 / ¥140 | $4 / $20 |
 | Claude 5.5 Sonnet | `Claude-5-5-Sonnet/Anthropic [7r:1$][按量][官方API]` | ¥14 / ¥70 | $2 / $10 |
+| Claude 5.5 Haiku | `Claude-5-5-Haiku/Anthropic [7r:1$][按量][官方API]` | ¥0.7 / ¥3.5<br><small>上下文 >100K：¥3.5 / ¥17.5</small> | $0.1 / $0.5<br><small>上下文 >100K：$0.5 / $2.5</small> |
 | Claude 5.2 Fable | `Claude-5-2-Fable/Anthropic [7r:1$][按量][官方API]` | ¥56 / ¥280 | $8 / $40 |
 | Claude 5.1 Fable | `Claude-5-1-Fable/Anthropic [7r:1$][按量][官方API]` | ¥70 / ¥350 | $10 / $50 |
 | Claude 5 Fable | `Claude-5-Fable/Anthropic [7r:1$][按量][官方API]` | ¥70 / ¥350 | $10 / $50 |
@@ -71,7 +76,7 @@ outline: deep
 | Claude 4.6 Opus | `Claude-4-6-Opus/Anthropic [7r:1$][按量][官方API]` | ¥35 / ¥175 | $5 / $25 |
 | Claude 4.6 Sonnet | `Claude-4-6-Sonnet/Anthropic [7r:1$][按量][官方API]` | ¥21 / ¥105 | $3 / $15 |
 
-> **缓存**：读取为输入价的 10%（Claude 5.5 系列为 5%，Claude 5.1 / 5.2 Fable 为 2.5%）；5 分钟写入为 125%，Claude 5.5 系列、5.1 / 5.2 Fable 另支持 1 小时写入，为 200%。
+> **缓存**：读取为输入价的 10%（Claude 5.5 / 5.6 的 Opus / Sonnet 为 5%，Claude 5.1 / 5.2 Fable 为 2.5%）；5 分钟写入为 125%，Claude 5.5 / 5.6 系列、5.1 / 5.2 Fable 另支持 1 小时写入，为 200%。
 
 ### Kiro 渠道
 
@@ -155,17 +160,21 @@ Gemini 官方价：[Google API 价格表](https://aistudio.google.com/docs/prici
 | --- | --- | --- | --- | --- |
 | `DeepSeek-V4.1-Flash [官方8折][按量]` | 空闲时段 | ¥0.016（¥0.02） | ¥0.8（¥1） | ¥3.2（¥4） |
 | | 高峰时段 | ¥0.032（¥0.04） | ¥1.6（¥2） | ¥6.4（¥8） |
+| `DeepSeek-V4.1-Flash-UltraFast [官方8折][按量]` | 全时段 | ¥0.04（¥0.05） | ¥2（¥2.5） | ¥8（¥10） |
 | `DeepSeek-V4-Pro [官方8折][按量]` | 空闲时段 | ¥0.12（¥0.15） | ¥3.6（¥4.5） | ¥10.8（¥13.5） |
 | | 高峰时段 | ¥0.24（¥0.30） | ¥7.2（¥9） | ¥21.6（¥27） |
 
 > **高峰时段**：北京时间周一至周五 9:00–12:00、14:00–18:00（中国法定节假日除外）。其余时间按空闲价计费，约为高峰价的一半。
+>
+> **UltraFast**：全时段统一计费，不区分峰谷；缓存写入按输入价（缓存未命中）另行收费。
 
-官方价：[DeepSeek 价格表](https://api-docs.deepseek.com/zh-cn/quick_start/pricing)。
+UltraFast 价格依据渠道计费配置，括号内价格按 8 折规则换算。官方价：[DeepSeek 价格表](https://api-docs.deepseek.com/zh-cn/quick_start/pricing)。
 
 ### GLM
 
 | 模型 ID | 输入<br><small>缓存命中</small> | 输入<br><small>缓存未命中</small> | 输出 |
 | --- | --- | --- | --- |
+| `GLM-5.4 [官方8折][按量]` | ¥1.6（¥2） | ¥6.4（¥8） | ¥22.4（¥28） |
 | `GLM-5.3 [官方8折][按量]` | ¥1.6（¥2） | ¥6.4（¥8） | ¥22.4（¥28） |
 | `GLM-5.3-Flash [官方8折][按量]` | ¥0.184（¥0.23） | ¥0.64（¥0.8） | ¥2.24（¥2.8） |
 
@@ -177,6 +186,7 @@ Gemini 官方价：[Google API 价格表](https://aistudio.google.com/docs/prici
 
 | 模型 ID | 输入<br><small>缓存命中</small> | 输入<br><small>缓存未命中</small> | 输出 |
 | --- | --- | --- | --- |
+| `Kimi-K3.2-Flash [官方8折][按量]` | ¥0.032（¥0.04） | ¥1.6（¥2） | ¥6.4（¥8） |
 | `Kimi-K3.1-Pro [官方8折][按量]` | ¥1.04（¥1.3） | ¥10.4（¥13） | ¥54.4（¥68） |
 | `Kimi-K3.1-Pro-HighSpeed [官方8折][按量]` | ¥1.04（¥1.3） | ¥20.8（¥26） | ¥108.8（¥136） |
 | `Kimi-K3 [官方8折][按量]` | ¥1.6（¥2） | ¥16（¥20） | ¥80（¥100） |
@@ -189,14 +199,24 @@ K3.1 两款价格依据渠道计费配置，括号内价格按 8 折规则换算
 
 | 模型 ID | 输入长度 | 输入<br><small>缓存命中</small> | 输入<br><small>缓存未命中</small> | 输出 |
 | --- | --- | --- | --- | --- |
+| `MiniMax-M4 [官方8折][按量]` | 全长度 | ¥0.24（¥0.30） | ¥4（¥5） | ¥16（¥20） |
+| `MiniMax-M4-HighSpeed [官方8折][按量]` | 全长度 | ¥0.48（¥0.60） | ¥8（¥10） | ¥32（¥40） |
 | `MiniMax-M3 [官方8折][按量]` | ≤512K | ¥0.336（¥0.42） | ¥1.68（¥2.10） | ¥6.72（¥8.40） |
 | | >512K | ¥0.672（¥0.84） | ¥3.36（¥4.20） | ¥13.44（¥16.80） |
 
-> **长上下文**：输入超过 512K Token 时，整次请求按高价档计费。
->
-> 表中官方价已计入官方永久五折优惠，本站再按该价格的 8 折计费。
+> **MiniMax-M3 说明**：输入超过 512K Token 时，整次请求按高价档计费；表中官方价已计入官方永久五折优惠，本站再按该价格的 8 折计费。
 
 官方价：[MiniMax 计费文档](https://platform.minimax.cn/docs/pricing/overview)。
+
+### Qwen
+
+| 模型 ID | 输入<br><small>缓存命中</small> | 输入<br><small>缓存未命中</small> | 输出 |
+| --- | --- | --- | --- |
+| `Qwen4-Max [官方8折][按量]` | ¥0.4（¥0.5） | ¥8（¥10） | ¥24（¥30） |
+
+> **缓存写入**：5 分钟按输入价（缓存未命中）的 125% 另行收费，1 小时为 200%。
+
+官方价：[阿里云百炼模型价格](https://help.aliyun.com/zh/model-studio/model-pricing)。
 
 ## 使用说明
 
@@ -207,7 +227,7 @@ K3.1 两款价格依据渠道计费配置，括号内价格按 8 折规则换算
 - **OpenAI 兼容接口**（`/v1/chat/completions`）：所有模型均可使用。
 - **Anthropic 接口**（`/v1/messages`）：Claude 系列可使用。
 - **Gemini 原生接口**（`/v1beta/models/{model}:generateContent`）：Gemini 系列可使用。
-- **Responses API**（`/v1/responses`）：Gemini、DeepSeek、GLM、Kimi、MiniMax 可使用，支持流式输出；Claude 请使用前两种接口。
+- **Responses API**（`/v1/responses`）：Gemini、DeepSeek、GLM、Kimi、MiniMax、Qwen 可使用，支持流式输出；Claude 请使用前两种接口。
 
 接入步骤见 [API 使用教程](./)，套餐与购买规则见[购买与套餐](/buy)。
 
